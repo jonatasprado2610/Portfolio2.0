@@ -15,7 +15,7 @@ function scroll(){
         //console.log('saiu')
     }
 
-    console.log(scrolly)
+   
 }
 
 let menu = document.querySelector('#menu')
